@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jay Mataji Aluminium</title>
+<meta name="claude:search" content="Preview website for Jay Mataji Aluminium, a family aluminium business. The home page has a large banner scene with a quote, an about us section, and three blocks leading to separate pages for windows, doors, and railings and grills. Each product opens WhatsApp with a ready message. Charcoal and champagne-gold colours, light and dark themes.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+:root{--bg:#f4f5f6;--surface:#fff;--text:#202226;--muted:#5d636b;--line:#dcdfe2;--dark:#26282c;--gold:#c8a96a;--goldtext:#85692c;--wa:#1a8f4a;--glass:#cfe3ee;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17181a;--surface:#212326;--text:#ececec;--muted:#a0a5ab;--line:#33363a;--dark:#101113;--goldtext:#d8bd82;--glass:#35505f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17181a;--surface:#212326;--text:#ececec;--muted:#a0a5ab;--line:#33363a;--dark:#101113;--goldtext:#d8bd82;--glass:#35505f;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Barlow",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.55;font-size:1.05rem}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:700;line-height:1.1}
+a{color:inherit}
+[hidden]{display:none !important}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--dark);color:#fff;border-bottom:3px solid var(--gold)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:12px}
+.logo{font-family:"Barlow Condensed",system-ui,sans-serif;font-weight:700;font-size:1.6rem;text-decoration:none;color:var(--gold)}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;color:#e9e6df}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--wa);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:6px;text-align:center}
+.btn:hover{filter:brightness(1.1)}
+a:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+.hero{position:relative;min-height:480px;display:flex;align-items:center;background:#1d1f22;overflow:hidden}
+.scene{position:absolute;inset:0;width:100%;height:100%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,21,23,.94) 0,rgba(20,21,23,.78) 48%,rgba(20,21,23,.05) 100%)}
+.hero-in{position:relative;z-index:1;color:#fff;padding-top:60px;padding-bottom:60px}
+.hero blockquote{margin:0;max-width:15em}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);margin:0 0 10px}
+.hero cite{display:block;font-style:normal;color:var(--gold);font-weight:600;margin-bottom:24px}
+@media (max-width:700px){.hero:after{background:rgba(20,21,23,.8)}}
+.sec{padding:48px 0}
+.sec h2{font-size:2.1rem;margin:0 0 6px}
+.sec h2:after{content:"";display:block;width:56px;height:4px;background:var(--gold);margin-top:8px}
+.lead{color:var(--muted);margin:14px 0 24px;max-width:38em}
+.about{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:start}
+@media (max-width:760px){.about-grid{grid-template-columns:1fr}}
+.about p{margin:0;color:var(--muted)}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:520px){.points{grid-template-columns:1fr}}
+.points div{border-left:4px solid var(--gold);padding-left:14px}
+.points h3{margin:0 0 4px;font-size:1.3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card,.bc{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.bc{text-decoration:none}
+.bc:hover{border-color:var(--gold)}
+.card h3,.bc h3{margin:0;font-size:1.35rem}
+.card p,.bc p{margin:0;color:var(--muted);font-size:.97rem}
+.go{color:var(--goldtext);font-weight:600;margin-top:auto}
+.art{height:170px;display:flex;align-items:center;justify-content:center;background:var(--bg);border-radius:8px}
+.card .btn{margin-top:auto}
+.note{background:var(--surface);border:1px dashed var(--line);border-radius:8px;padding:12px 14px;color:var(--muted);font-size:.93rem;margin-top:26px}
+footer{background:var(--dark);color:#bdb9b0;padding:26px 0;border-top:3px solid var(--gold)}
+.win,.door,.rail,.grill{--c:#c8a96a}
+.win{width:190px;height:120px;border:9px solid var(--c);display:grid;grid-template-columns:1fr 1fr;background:var(--glass)}
+.win i{border-right:6px solid var(--c)}
+.win i:last-child{border-right:0}
+.win.slide i:first-child{box-shadow:inset 0 0 0 5px var(--c)}
+.win.one{grid-template-columns:1fr}
+.win.louver{grid-template-columns:1fr;background:repeating-linear-gradient(180deg,var(--glass) 0 10px,var(--c) 10px 13px)}
+.door{width:100px;height:150px;border:9px solid var(--c);background:linear-gradient(var(--glass) 0 55%,var(--c) 55% 100%);position:relative}
+.door:after{content:"";position:absolute;right:8px;top:62%;width:6px;height:20px;border-radius:3px;background:#eee;border:1px solid #888}
+.door.sliding{width:190px;height:140px;background:linear-gradient(90deg,var(--glass) 0 48%,var(--c) 48% 52%,var(--glass) 52% 100%)}
+.door.sliding:after{display:none}
+.door.bath{background:repeating-linear-gradient(0deg,var(--c) 0 6px,rgba(0,0,0,.15) 6px 7px)}
+.door.wood{--c:#9a6b3f;background:repeating-linear-gradient(90deg,var(--c) 0 14px,rgba(0,0,0,.2) 14px 16px)}
+.rail{width:200px;height:110px;border-top:9px solid var(--c);border-bottom:9px solid var(--c);background:repeating-linear-gradient(90deg,var(--c) 0 5px,transparent 5px 20px)}
+.rail.glass{background:var(--glass)}
+.grill{width:150px;height:120px;border:8px solid var(--c);background:repeating-linear-gradient(90deg,var(--c) 0 4px,transparent 4px 24px),repeating-linear-gradient(0deg,var(--c) 0 4px,transparent 4px 24px)}
+.grill.deco{background:repeating-linear-gradient(45deg,var(--c) 0 4px,transparent 4px 22px),repeating-linear-gradient(-45deg,var(--c) 0 4px,transparent 4px 22px)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#home">Jay Mataji Aluminium</a>
+  <nav><a href="#windows">Windows</a><a href="#doors">Doors</a><a href="#railings">Railings and grills</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main>
+  <div id="homeview">
+    <div class="hero">
+      <svg class="scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fbcd8"/><stop offset="1" stop-color="#e6f0f5"/></linearGradient>
+          <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3d42"/><stop offset="1" stop-color="#1d1f22"/></linearGradient>
+          <pattern id="bars" width="28" height="110" patternUnits="userSpaceOnUse"><rect x="11" width="6" height="110" fill="#c8a96a"/></pattern>
+          <pattern id="mesh" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 0H28M0 0V28" stroke="#c8a96a" stroke-width="4" fill="none"/></pattern>
+        </defs>
+        <rect width="1200" height="520" fill="url(#wall)"/>
+        <rect x="620" y="50" width="340" height="260" fill="#c8a96a"/>
+        <rect x="636" y="66" width="308" height="228" fill="url(#sky)"/>
+        <rect x="786" y="66" width="8" height="228" fill="#c8a96a"/>
+        <polygon points="660,66 730,66 676,294 636,294 636,120" fill="#fff" opacity=".28"/>
+        <rect x="440" y="140" width="140" height="150" fill="url(#sky)" stroke="#c8a96a" stroke-width="10"/>
+        <rect x="445" y="145" width="130" height="140" fill="url(#mesh)"/>
+        <rect x="0" y="392" width="1200" height="12" fill="#c8a96a"/>
+        <rect x="0" y="404" width="1200" height="106" fill="url(#bars)"/>
+        <rect x="0" y="508" width="1200" height="12" fill="#c8a96a"/>
+        <rect x="1010" y="100" width="150" height="420" fill="#c8a96a"/>
+        <rect x="1024" y="114" width="122" height="200" fill="url(#sky)"/>
+        <rect x="1024" y="326" width="122" height="194" fill="#a98c52"/>
+        <rect x="1126" y="350" width="9" height="48" rx="4" fill="#f1efe9"/>
+      </svg>
+      <div class="wrap hero-in">
+        <blockquote>
+          <h1>&ldquo;Strong frames, clean finish, made to fit your home.&rdquo;</h1>
+          <cite>Jay Mataji Aluminium</cite>
+        </blockquote>
+        <a class="btn" data-wa="general">Message us on WhatsApp</a>
+      </div>
+    </div>
+
+    <section class="sec about"><div class="wrap">
+      <div class="about-grid">
+        <div>
+          <h2>About us</h2>
+          <p class="lead">Jay Mataji Aluminium is a family business. We make aluminium windows, doors, railings and grills, and wooden doors too, and we build each piece to suit the home it goes into.</p>
+        </div>
+        <div class="points">
+          <div><h3>Our work</h3><p>We make windows, doors, railings and grills in many types and colours, and we finish every piece with care so it lasts.</p></div>
+          <div><h3>Our nature</h3><p>We treat every customer like a neighbour: honest advice, fair talk and no pressure to buy.</p></div>
+          <div><h3>How we talk to you</h3><p>Message us on WhatsApp any time. Tell us what you need, send a photo or the size, and we reply in simple words.</p></div>
+          <div><h3>How we meet your needs</h3><p>You tell us the type, size and colour you want. We help you choose, and we make it the way you asked.</p></div>
+        </div>
+      </div>
+      <div class="note">Sample text. Please tell me what to change so it sounds like your dad&rsquo;s real business.</div>
+    </div></section>
+
+    <section class="sec"><div class="wrap">
+      <h2>Our products</h2>
+      <p class="lead">Choose a section to see all the types we provide.</p>
+      <div class="grid">
+        <a class="bc" href="#windows"><div class="art"><div class="win slide"><i></i><i></i></div></div><h3>Windows</h3><p>Sliding, casement, fixed and louvered windows.</p><span class="go">See all windows</span></a>
+        <a class="bc" href="#doors"><div class="art"><div class="door"></div></div><h3>Doors</h3><p>Swing, sliding, bathroom and wooden doors.</p><span class="go">See all doors</span></a>
+        <a class="bc" href="#railings"><div class="art"><div class="grill deco"></div></div><h3>Railings and grills</h3><p>Bar, glass, square and decorative designs.</p><span class="go">See all railings and grills</span></a>
+      </div>
+      <div class="note">Preview only: the banner and pictures are drawings. Real photos of your work will replace them.</div>
+    </div></section>
+  </div>
+
+  <section class="sec" id="windows"><div class="wrap">
+    <h2>Windows</h2><p class="lead">Tap the button on any window to ask us about it on WhatsApp.</p>
+    <div class="grid" id="g-windows"></div>
+  </div></section>
+
+  <section class="sec" id="doors"><div class="wrap">
+    <h2>Doors</h2><p class="lead">Aluminium doors for rooms, bathrooms and balconies, and wooden doors.</p>
+    <div class="grid" id="g-doors"></div>
+  </div></section>
+
+  <section class="sec" id="railings"><div class="wrap">
+    <h2>Railings and grills</h2><p class="lead">For balconies, stairs and window security.</p>
+    <div class="grid" id="g-railings"></div>
+  </div></section>
+
+  <section class="sec" id="contact"><div class="wrap">
+    <h2>Contact us</h2>
+    <p class="lead">Tell us which type you want and the approximate size, and we will reply on WhatsApp.</p>
+    <a class="btn" data-wa="general">Open WhatsApp</a>
+  </div></section>
+</main>
+
+<footer><div class="wrap">&copy; 2026 Jay Mataji Aluminium. Windows, doors and railings.</div></footer>
+
+<script>
+// Replace with the real WhatsApp number: country code + number, no + or spaces
+var WA_NUMBER = "918487916512";
+var PRODUCTS = {
+  windows:[
+    {n:"Sliding window",cls:"win slide",inner:"<i></i><i></i>",d:"Panels slide sideways. Saves space and suits most rooms."},
+    {n:"Casement window",cls:"win",inner:"<i></i><i></i>",d:"Opens outward on hinges like a door. Good airflow."},
+    {n:"Fixed glass window",cls:"win one",inner:"<i></i>",d:"Does not open. Gives light and a clear view."},
+    {n:"Louvered window",cls:"win louver",inner:"",d:"Slats for ventilation. Often used in bathrooms and kitchens."}
+  ],
+  doors:[
+    {n:"Swing door",cls:"door",d:"Hinged door with glass and aluminium panel."},
+    {n:"Sliding door",cls:"door sliding",d:"Glass doors that slide, for balconies and large openings."},
+    {n:"Bathroom door",cls:"door bath",d:"Water-proof aluminium door for bathrooms and toilets."},
+    {n:"Wooden door",cls:"door wood",d:"Wooden doors for bedrooms and main entrances."}
+  ],
+  railings:[
+    {n:"Bar railing",cls:"rail",d:"Vertical bars for balconies and terraces."},
+    {n:"Glass railing",cls:"rail glass",d:"Glass panels held by an aluminium frame, for a clean look."},
+    {n:"Square grill",cls:"grill",d:"Window grill for safety, in a square pattern."},
+    {n:"Decorative grill",cls:"grill deco",d:"Design pattern grill for windows and gates."}
+  ]
+};
+function waLink(t){return "https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(t);}
+function build(group){
+  var host=document.getElementById("g-"+group);
+  PRODUCTS[group].forEach(function(p){
+    var card=document.createElement("div");
+    card.className="card";
+    card.innerHTML='<div class="art"><div class="'+p.cls+'">'+(p.inner||"")+'</div></div><h3>'+p.n+'</h3><p>'+p.d+'</p><a class="btn" target="_blank" rel="noopener">Ask about this on WhatsApp</a>';
+    card.querySelector(".btn").href=waLink("Hello Jay Mataji Aluminium, I want to know about your "+p.n+". Please share details.");
+    host.appendChild(card);
+  });
+}
+Object.keys(PRODUCTS).forEach(build);
+document.querySelectorAll("[data-wa]").forEach(function(a){
+  a.href=waLink("Hello Jay Mataji Aluminium, I would like to know about your windows, doors and railings.");
+  a.target="_blank"; a.rel="noopener";
+});
+var VIEWS=["home","windows","doors","railings","contact"];
+function viewEl(v){return document.getElementById(v==="home"?"homeview":v);}
+function route(){
+  var h=location.hash.slice(1); if(VIEWS.indexOf(h)<0) h="home";
+  VIEWS.forEach(function(v){viewEl(v).hidden=v!==h;});
+  document.title=(h==="home"?"":h.charAt(0).toUpperCase()+h.slice(1)+" - ")+"Jay Mataji Aluminium";
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route); route();
+</script>
+</body>
+</html>
